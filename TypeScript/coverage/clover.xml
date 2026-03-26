@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1774549537720" clover="3.2.0">
+  <project timestamp="1774549537720" name="All files">
+    <metrics statements="67" coveredstatements="66" conditionals="18" coveredconditionals="18" methods="18" coveredmethods="16" elements="103" coveredelements="100" complexity="0" loc="67" ncloc="67" packages="2" files="10" classes="10"/>
+    <package name="src">
+      <metrics statements="15" coveredstatements="14" conditionals="4" coveredconditionals="4" methods="6" coveredmethods="5"/>
+      <file name="gilded-tros-config.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\gilded-tros-config.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="36" type="stmt"/>
+        <line num="22" count="34" type="cond" truecount="2" falsecount="0"/>
+      </file>
+      <file name="gilded-tros.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\gilded-tros.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="7" count="36" type="cond" truecount="1" falsecount="0"/>
+        <line num="10" count="36" type="stmt"/>
+        <line num="11" count="36" type="cond" truecount="1" falsecount="0"/>
+        <line num="12" count="34" type="stmt"/>
+      </file>
+      <file name="item.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\item.ts">
+        <metrics statements="3" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="36" type="stmt"/>
+        <line num="6" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.updaters">
+      <metrics statements="52" coveredstatements="52" conditionals="14" coveredconditionals="14" methods="12" coveredmethods="11"/>
+      <file name="backstage-pass-updater.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\backstage-pass-updater.ts">
+        <metrics statements="12" coveredstatements="12" conditionals="6" coveredconditionals="6" methods="1" coveredmethods="1"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="7" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="10" count="4" type="stmt"/>
+        <line num="11" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="6" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="16" count="14" type="stmt"/>
+        <line num="17" count="14" type="stmt"/>
+      </file>
+      <file name="base-updater.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\base-updater.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="9" count="34" type="stmt"/>
+        <line num="13" count="20" type="stmt"/>
+        <line num="17" count="34" type="cond" truecount="1" falsecount="0"/>
+        <line num="18" count="34" type="cond" truecount="1" falsecount="0"/>
+      </file>
+      <file name="constants.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\constants.ts">
+        <metrics statements="10" coveredstatements="10" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="13" count="1" type="stmt"/>
+      </file>
+      <file name="good-wine-updater.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\good-wine-updater.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="7" count="4" type="stmt"/>
+        <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="4" type="stmt"/>
+      </file>
+      <file name="index.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\index.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="5" coveredmethods="4"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="3" type="stmt"/>
+        <line num="6" count="4" type="stmt"/>
+      </file>
+      <file name="normal-item-updater.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\normal-item-updater.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="7" count="4" type="stmt"/>
+        <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="4" type="stmt"/>
+      </file>
+      <file name="smelly-item-updater.ts" path="C:\Users\Lex\Documents\Projects\gilded-tros\TypeScript\src\updaters\smelly-item-updater.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="7" count="12" type="stmt"/>
+        <line num="8" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="12" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
